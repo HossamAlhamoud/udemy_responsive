@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "206371102354",
+    "project_id": "udemy-1eaf8",
+    "storage_bucket": "udemy-1eaf8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206371102354:android:c9f0c4046f896486ced04b",
+        "android_client_info": {
+          "package_name": "com.example.udemy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8Xu-EKVanVRmThwXpN6gZaX-_-MAUz0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
